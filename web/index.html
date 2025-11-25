@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice AI Chat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Voice AI Conversation</h1>
+        </header>
+        
+        <main>
+            <div class="chat-container" id="chatContainer"></div>
+            
+            <div class="controls">
+                <button id="recordBtn" class="btn btn-primary">
+                    🎤 Start Recording
+                </button>
+                <button id="stopBtn" class="btn btn-secondary" disabled>
+                    ⏹️ Stop Recording
+                </button>
+            </div>
+            
+            <div class="status" id="status">Ready to record</div>
+        </main>
+    </div>
+
+    <script>
+        window.API_ENDPOINT = 'https://zvowlwsmca.execute-api.us-east-1.amazonaws.com/dev';
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>

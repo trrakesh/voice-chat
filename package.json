@@ -1,0 +1,14 @@
+{
+  "name": "voice-ai-chat",
+  "version": "1.0.0",
+  "description": "Enterprise voice AI chat application",
+  "scripts": {
+    "deploy": "./scripts/deploy.sh",
+    "deploy:dev": "./scripts/deploy.sh dev",
+    "deploy:staging": "./scripts/deploy.sh staging",
+    "deploy:prod": "./scripts/deploy.sh prod"
+  },
+  "keywords": ["voice", "ai", "aws", "bedrock", "serverless"],
+  "author": "AWS",
+  "license": "MIT"
+}
