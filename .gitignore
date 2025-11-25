@@ -1,0 +1,6 @@
+node_modules/
+.aws-sam/
+.env
+*.log
+web/index-prod.html
+infrastructure/.aws-sam/
